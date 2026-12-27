@@ -1,6 +1,6 @@
 # RotorRemedy
 
-A free RC helicopter simulator for Windows and Linux, made for 3D flying and for the shortest possible delay between your sticks and the screen.
+A free RC helicopter simulator for Windows, Mac and Linux, made for 3D flying and for the shortest possible delay between your sticks and the screen.
 
 ### [⬇ Download the latest version](../../releases/latest)
 
@@ -58,9 +58,11 @@ Made from photos, six of them with real hills you can fly down into. All of them
 
 **Linux:** download the `Linux` file, unpack it and start `./rotorremedy`. It needs a system as new as Ubuntu 24.04.
 
-**Mac:** the newest version has no Mac file. The last one is in [version 0.18.0](../../releases/tag/v0.18.0), with instructions there.
+**Mac:** download the `Mac` file, unzip it, move RotorRemedy to your Applications folder and open it. It runs on Apple and Intel chips from macOS 11 on. It cannot save clips from the replay yet; everything else is the same.
 
-You need a 64-bit computer and graphics with OpenGL 3.3. There is nothing to install. The simulator works offline and keeps its settings in its own folder. To remove it, delete the folder.
+> The app is not signed here either, so the first time macOS refuses to open it. Choose *Done*, open *System Settings → Privacy & Security*, scroll down and choose *Open Anyway*. Up to macOS 14, right-click the app and choose *Open* instead.
+
+You need a 64-bit computer and graphics with OpenGL 3.3. There is nothing to install. The simulator works offline and keeps its settings in its own folder, on a Mac in `Library/Application Support/RotorRemedy` in your home folder. To remove it, delete the folder.
 
 The first start asks for your screen size and sets up your transmitter. `README.txt` in the download has the keys and everything else.
 
